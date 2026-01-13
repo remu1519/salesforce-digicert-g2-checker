@@ -1,0 +1,22 @@
+{
+  "name": "salesforce-digicert-g2-checker",
+  "version": "1.0.0",
+  "description": "Check DigiCert Global Root G2 compatibility for Salesforce certificate migration",
+  "type": "module",
+  "main": "src/check.mjs",
+  "scripts": {
+    "check": "node src/check.mjs"
+  },
+  "keywords": [
+    "salesforce",
+    "digicert",
+    "certificate",
+    "ssl",
+    "tls",
+    "g2"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
